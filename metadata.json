@@ -1,0 +1,6 @@
+{
+  "name": "이것이 역사다",
+  "description": "이미지나 텍스트로 질문을 입력하면 AI가 설명해주고 퀴즈를 통해 학습을 도와주는 역사 학습 앱입니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI 분석", "이미지 인식", "역사 학습"]
+}
